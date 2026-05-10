@@ -1,0 +1,71 @@
+# === Claude Code & Plugins ===
+.aidesigner/*
+!.aidesigner/.gitkeep
+.agents/
+.claude/skills/
+
+# === Environment & Secrets ===
+.env
+.env.local
+.env.*.local
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py.bak
+*.py.orig
+*.egg-info/
+dist/
+build/
+*.egg
+
+# === Node ===
+node_modules/
+
+# === Logs ===
+logs/*.log*
+!logs/.gitkeep
+
+# === Data / DB ===
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/backups/*.db
+data/*.json
+!data/.gitkeep
+
+# === Test Results & Playwright ===
+test-results/
+.playwright-mcp/
+*.png
+*.jpg
+*.jpeg
+screenshots/
+
+# === IDE ===
+.vscode/
+.idea/
+*.iml
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Editor Swap ===
+*.swp
+*.swo
+*~
+
+# === Cleanup staging dirs ===
+temp/
+debug/
+delete/
+backups/
+
+# === Misc ===
+plans/
+migrations/
+*.tmp
+*.log
