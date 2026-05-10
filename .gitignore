@@ -4,8 +4,9 @@
 .agents/
 .claude/skills/
 
-# === Environment & Secrets ===
+# === Env — NEVER commit real credentials ===
 .env
+!.env.example
 .env.local
 .env.*.local
 
@@ -35,6 +36,7 @@ data/*.db-wal
 data/backups/*.db
 data/*.json
 !data/.gitkeep
+!data/*.example.json
 
 # === Test Results & Playwright ===
 test-results/
@@ -62,10 +64,6 @@ Thumbs.db
 temp/
 debug/
 delete/
-backups/
 
-# === Misc ===
-plans/
-migrations/
 *.tmp
 *.log

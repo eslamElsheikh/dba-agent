@@ -1,0 +1,16 @@
+{
+  "snapshot": {
+    "slow_queries": [],
+    "missing_indexes": [],
+    "blocking_sessions": [],
+    "recent_deadlocks": [],
+    "wait_stats": [],
+    "unused_indexes": [],
+    "db_size_info": [],
+    "index_fragmentation": [],
+    "data_drops": [],
+    "errors": []
+  },
+  "analysis": null,
+  "last_update": null
+}
